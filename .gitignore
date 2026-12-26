@@ -3,4 +3,8 @@
 local.properties
 **/build/
 *.iml
-.DS_Store
+*.apk
+*.aab
+*.sqlite
+*.db
+*.zip
