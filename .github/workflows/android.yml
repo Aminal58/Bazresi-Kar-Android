@@ -19,7 +19,6 @@ jobs:
           gradle-version: '8.9'
 
       - name: Extract project
-        run: unzip -o BazresiKar_Android_partial.zip
 
       - name: Build APK
         working-directory: BazresiKarAndroid
