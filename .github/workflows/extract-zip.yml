@@ -4,7 +4,7 @@ name: Extract Android Project ZIP
 on:
   push:
     paths:
-      - 'BazresiKarAndroid_GitHub_Upload.zip'
+      - 'BazresiKar_Android_partial.zip'
   workflow_dispatch:
 
 permissions:
@@ -19,10 +19,10 @@ jobs:
 
       - name: Extract project
         run: |
-          unzip -o BazresiKarAndroid_GitHub_Upload.zip
+          unzip -o BazresiKar_Android_partial.zip
           rsync -a --exclude='.github/' BazresiKarAndroid/ ./
           rm -rf BazresiKarAndroid
-          rm -f BazresiKarAndroid_GitHub_Upload.zip
+          rm -f BazresiKar_Android_partial.zip
 
       - name: Commit extracted files
         run: |
